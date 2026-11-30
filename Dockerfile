@@ -1,7 +1,7 @@
 FROM caddy:2.11.9-builder AS builder
 
 RUN xcaddy build v2.11.9 \
-    --with github.com/caddy-dns/route53@v1.6.2
+    --with github.com/caddy-dns/route53@v1.6.3
 
 FROM caddy:2.11.9
 
